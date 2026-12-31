@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#101114"/><title>2027 — Personal OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">27</div><div><b>YEAR / 2027</b><small>PERSONAL OPERATING SYSTEM</small></div></div>
+    <div class="side-label">WORKSPACES</div>
+    <button class="nav-item active" data-page="life"><span class="nav-icon">◫</span><span><b>Life tracker</b><small>Personal performance</small></span></button>
+    <button class="nav-item" data-page="trading"><span class="nav-icon">⌁</span><span><b>Trading journal</b><small>Paper trading · analytics</small></span></button>
+    <div class="side-bottom"><div class="year-card"><span class="live-dot"></span><span>2027 SYSTEM</span><strong id="sideDate">JAN 01</strong><small>One day at a time.</small></div><div class="side-foot">BUILT FOR CONSISTENCY <span>✳</span></div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div class="crumb"><span>WORKSPACE</span><i>/</i><b id="crumbPage">LIFE TRACKER</b></div><div class="top-right"><span class="status-pill"><span class="live-dot"></span> LOCAL DATA</span><span class="avatar">27</span></div></header>
+    <section id="lifePage" class="page"></section>
+    <section id="tradingPage" class="page hidden"></section>
+    <footer class="footer">2027 PERSONAL OS <span>·</span> YOUR DATA STAYS IN THIS BROWSER</footer>
+  </main>
+</div>
+<div id="modalRoot"></div>
+<script src="/app.js"></script>
+</body></html>
